@@ -67,10 +67,47 @@
 # print(f"Największa: {najw}")
 
 
-#zad 6
-lista = []
-n = int(input("Liczba studentow: "))
-for i in range(n):
-    wynik = int(input("Wynik: "))
+
+# #zad 6
+
+# lista = []
+# suma = 0
+# zal = 0
+# n = int(input("Liczba studentow: "))
+
+# for i in range(n):
+#     wynik = int(input("Wynik: "))
+#     while wynik > 100 or wynik < 0:
+#         print("Niepoprawny wynik")
+#         wynik = int(input("Wynik: "))
+
+#     if wynik <= 100 or wynik > 0:
+#         lista.append(wynik)
+# print(f"Wyniki: {lista}")
+
+# for el in lista:
+#     suma += el
+#     if el >= 50:
+#         zal += 1
+
+# srednia = suma/len(lista)
+# print(f"Średnia: {srednia}")
+# print(f"Liczba zaliczeń: {zal}")
 
 
+
+# #Zad 7
+# n = int(input())
+# lista = []
+# nowa = []
+# for i in range(n):
+#     liczba = int(input())
+#     lista.append(liczba)
+
+# szukana = int(input())
+# for i in range(len(lista)):
+#     if lista[i] == szukana:
+#         print(f"Indeks: {i}")
+#         nowa.append(i)
+# if len(nowa) == 0:
+#     print("Nie znaleziono")
